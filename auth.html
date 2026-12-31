@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sign in or create your CampusConnect student account.">
+
+    <title>Account Access | CampusConnect</title>
+
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+    <header class="auth-header">
+
+        <a href="index.html" class="logo">
+            Campus<span>Connect.</span>
+        </a>
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+    </header>
+
+
+    <main class="auth-container">
+
+        <!-- Left Side -->
+        <section class="auth-info">
+
+            <span class="info-label">WELCOME TO CAMPUSCONNECT</span>
+
+            <h1>
+                Your academic
+                journey starts
+                <span>here.</span>
+            </h1>
+
+            <p>
+                Create your student account and bring your
+                academic activities together in one place.
+            </p>
+
+            <div class="info-benefits">
+
+                <div class="benefit">
+                    <span>✓</span>
+                    Organize your university courses
+                </div>
+
+                <div class="benefit">
+                    <span>✓</span>
+                    Track assignments and deadlines
+                </div>
+
+                <div class="benefit">
+                    <span>✓</span>
+                    Manage your study schedule
+                </div>
+
+            </div>
+
+            <div class="info-decoration">
+                <div class="decoration-circle circle-one"></div>
+                <div class="decoration-circle circle-two"></div>
+            </div>
+
+        </section>
+
+
+        <!-- Right Side -->
+        <section class="auth-form-section">
+
+            <div class="auth-card">
+
+                <div class="form-heading">
+
+                    <span class="section-label">YOUR ACCOUNT</span>
+
+                    <h2 id="form-title">Welcome Back!</h2>
+
+                    <p id="form-description">
+                        Enter your details to access your account.
+                    </p>
+
+                </div>
+
+
+                <!-- Form Tabs -->
+                <div class="form-tabs">
+
+                    <button type="button"
+                        class="tab active"
+                        id="login-tab">
+
+                        Log In
+
+                    </button>
+
+                    <button type="button"
+                        class="tab"
+                        id="register-tab">
+
+                        Create Account
+
+                    </button>
+
+                </div>
+
+
+                <!-- Login Form -->
+                <form id="login-form" class="auth-form">
+
+                    <div class="form-group">
+
+                        <label for="login-email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="login-email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="login-password">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="login-password"
+                                placeholder="Enter your password"
+                                required
+                                minlength="8"
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                data-target="login-password">
+
+                                Show
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-options">
+
+                        <label class="remember-option">
+
+                            <input type="checkbox" id="remember">
+
+                            Remember me
+
+                        </label>
+
+                        <a href="#" class="forgot-link"
+                            id="forgot-password">
+
+                            Forgot password?
+
+                        </a>
+
+                    </div>
+
+
+                    <button type="submit" class="submit-btn">
+
+                        Log In →
+
+                    </button>
+
+                    <p class="form-message" id="login-message"
+                        aria-live="polite"></p>
+
+                    <p class="switch-text">
+
+                        Don't have an account?
+
+                        <button type="button" id="open-register">
+                            Sign Up
+                        </button>
+
+                    </p>
+
+                </form>
+
+
+                <!-- Registration Form -->
+                <form id="register-form" class="auth-form hidden">
+
+                    <div class="form-group">
+
+                        <label for="full-name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="full-name"
+                            placeholder="Enter your full name"
+                            required
+                            minlength="3"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="register-email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="register-email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="student-id">
+                            Student ID
+                        </label>
+
+                        <input
+                            type="text"
+                            id="student-id"
+                            placeholder="Enter your student ID"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="register-password">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="register-password"
+                                placeholder="Create a password"
+                                required
+                                minlength="8"
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                data-target="register-password">
+
+                                Show
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="confirm-password">
+                            Confirm Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            placeholder="Confirm your password"
+                            required
+                            minlength="8"
+                        >
+
+                    </div>
+
+
+                    <label class="terms-option">
+
+                        <input type="checkbox" id="terms" required>
+
+                        I agree to the terms and conditions.
+
+                    </label>
+
+
+                    <button type="submit" class="submit-btn">
+
+                        Create Account →
+
+                    </button>
+
+                    <p class="form-message" id="register-message"
+                        aria-live="polite"></p>
+
+                    <p class="switch-text">
+
+                        Already have an account?
+
+                        <button type="button" id="open-login">
+                            Log In
+                        </button>
+
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="auth-footer">
+
+        <p>
+            © <span id="year"></span> CampusConnect.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,458 @@
+/* ==============================
+   1. GLOBAL STYLES
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d19;
+    color: #f8fafc;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+
+/* ==============================
+   2. HEADER
+============================== */
+
+.auth-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #60a5fa;
+}
+
+.back-home {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.back-home:hover {
+    color: #60a5fa;
+}
+
+
+/* ==============================
+   3. MAIN LAYOUT
+============================== */
+
+.auth-container {
+    max-width: 1250px;
+    min-height: 720px;
+    margin: auto;
+    padding: 55px 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+
+/* ==============================
+   4. LEFT INFORMATION
+============================== */
+
+.auth-info {
+    position: relative;
+    overflow: hidden;
+    padding: 40px 20px;
+}
+
+.info-label,
+.section-label {
+    color: #60a5fa;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.auth-info h1 {
+    font-size: clamp(40px, 5vw, 62px);
+    line-height: 1.15;
+    margin: 25px 0;
+    letter-spacing: -2px;
+}
+
+.auth-info h1 span {
+    color: #60a5fa;
+}
+
+.auth-info > p {
+    color: #94a3b8;
+    line-height: 1.8;
+    max-width: 450px;
+}
+
+.info-benefits {
+    margin-top: 35px;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.benefit span {
+    background: #173c32;
+    color: #4ade80;
+    width: 25px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+}
+
+
+/* ==============================
+   5. DECORATION
+============================== */
+
+.info-decoration {
+    position: relative;
+    height: 70px;
+    margin-top: 30px;
+}
+
+.decoration-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+}
+
+.circle-one {
+    width: 60px;
+    height: 60px;
+    background: #2563eb;
+    opacity: 0.5;
+}
+
+.circle-two {
+    width: 40px;
+    height: 40px;
+    background: #9333ea;
+    opacity: 0.5;
+    left: 45px;
+    top: 25px;
+}
+
+
+/* ==============================
+   6. FORM CARD
+============================== */
+
+.auth-form-section {
+    display: flex;
+    justify-content: center;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 470px;
+    background: #101a2d;
+    border: 1px solid #26364e;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+}
+
+.form-heading {
+    margin-bottom: 25px;
+}
+
+.form-heading h2 {
+    font-size: 28px;
+    margin: 12px 0 8px;
+}
+
+.form-heading p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   7. FORM TABS
+============================== */
+
+.form-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #17243a;
+    padding: 5px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.tab {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #94a3b8;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tab.active {
+    background: #2563eb;
+    color: white;
+}
+
+
+/* ==============================
+   8. FORM FIELDS
+============================== */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #dbeafe;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    background: #17243a;
+    border: 1px solid #334155;
+    border-radius: 7px;
+    outline: none;
+    color: white;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder {
+    color: #64748b;
+}
+
+.form-group input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.12);
+}
+
+
+/* ==============================
+   9. PASSWORD FIELD
+============================== */
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.show-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #60a5fa;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   10. FORM OPTIONS
+============================== */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0 23px;
+    font-size: 12px;
+}
+
+.remember-option,
+.terms-option {
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.forgot-link {
+    color: #60a5fa;
+}
+
+.terms-option {
+    font-size: 12px;
+    margin: 15px 0 20px;
+}
+
+
+/* ==============================
+   11. SUBMIT BUTTON
+============================== */
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: #60a5fa;
+    color: #08111f;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #93c5fd;
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   12. SWITCH FORMS
+============================== */
+
+.switch-text {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+.switch-text button {
+    border: none;
+    background: transparent;
+    color: #60a5fa;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+.form-message {
+    font-size: 12px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.form-message.success {
+    color: #4ade80;
+}
+
+.form-message.error {
+    color: #f87171;
+}
+
+
+/* ==============================
+   13. FOOTER
+============================== */
+
+.auth-footer {
+    border-top: 1px solid #1e293b;
+    padding: 20px;
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   14. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 850px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .auth-info {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .auth-info > p {
+        margin: auto;
+    }
+
+    .info-benefits {
+        display: inline-block;
+        text-align: left;
+    }
+
+    .info-decoration {
+        display: none;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .auth-header {
+        padding: 18px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .back-home {
+        font-size: 12px;
+    }
+
+    .auth-container {
+        padding: 30px 15px;
+    }
+
+    .auth-info h1 {
+        font-size: 39px;
+    }
+
+    .auth-card {
+        padding: 23px 18px;
+    }
+
+    .form-heading h2 {
+        font-size: 24px;
+    }
+
+}
